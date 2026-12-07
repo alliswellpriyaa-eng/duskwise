@@ -1,6 +1,6 @@
 {
   "name": "duskwise",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Comfort-first CSS library whose theme adapts to the time of day, sunset and weather.",
   "type": "module",
   "main": "./dist/index.cjs",
