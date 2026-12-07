@@ -105,6 +105,7 @@ any mood drops below its required ratio.
 - [ ] Final name + npm availability check
 - [ ] React package: `<AmbientThemeProvider>`, `useAmbientTheme()`, components
 - [ ] Tailwind v4 preset
-- [ ] CI (GitHub Actions), Changesets, publish 0.1.0 beta
+- [x] Publish 0.1.0 to npm
+- [ ] CI (GitHub Actions), Changesets
 
 MIT License.
